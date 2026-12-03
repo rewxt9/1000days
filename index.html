@@ -1,0 +1,965 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#180b16">
+<title>1000 дней с тобой ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg:#180b16;
+  --pink:#f3a6bd;
+  --rose:#d96b91;
+  --cream:#fff0e9;
+}
+
+* { box-sizing:border-box; }
+
+html { scroll-behavior:smooth; }
+
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--cream);
+  font-family:'DM Sans',sans-serif;
+  overflow-x:hidden;
+}
+
+body:before {
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:-1;
+  background:
+    radial-gradient(ellipse at 15% 15%,#63234266,transparent 42%),
+    radial-gradient(ellipse at 85% 55%,#47203f66,transparent 40%),
+    linear-gradient(145deg,#180b16,#24101f 55%,#120912);
+}
+
+a { color:inherit; }
+
+section {
+  padding:90px 22px;
+  position:relative;
+}
+
+.container {
+  width:min(1060px,100%);
+  margin:auto;
+}
+
+.eyebrow {
+  letter-spacing:.24em;
+  text-transform:uppercase;
+  font-size:11px;
+  color:var(--pink);
+  font-weight:700;
+}
+
+h1,h2,h3 {
+  font-family:'Playfair Display',serif;
+  font-weight:500;
+}
+
+h2 {
+  font-size:clamp(34px,6vw,58px);
+  line-height:1.08;
+  margin:14px 0 18px;
+}
+
+p {
+  line-height:1.8;
+  color:#e5cbd6;
+}
+
+.center { text-align:center; }
+
+/* HERO */
+
+.hero {
+  min-height:100svh;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  padding:80px 20px 70px;
+  overflow:hidden;
+}
+
+.hero-inner {
+  max-width:850px;
+  position:relative;
+  z-index:2;
+}
+
+.hero-kicker {
+  color:var(--pink);
+  font-size:13px;
+  letter-spacing:.3em;
+  text-transform:uppercase;
+}
+
+.hero h1 {
+  font-size:clamp(56px,11vw,112px);
+  line-height:.98;
+  margin:24px 0 20px;
+}
+
+.hero h1 em {
+  color:var(--pink);
+  font-weight:500;
+}
+
+.hero-sub {
+  font-size:clamp(15px,2.4vw,19px);
+  max-width:550px;
+  margin:0 auto;
+  color:#e7cbd7;
+}
+
+.hero-date {
+  margin:35px auto 0;
+  color:#e8a9bf;
+  font-size:13px;
+  letter-spacing:.18em;
+}
+
+.scroll {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-top:55px;
+  color:#d9b7c7;
+  text-decoration:none;
+  font-size:12px;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+}
+
+.scroll span {
+  font-size:20px;
+  animation:bob 1.7s infinite;
+}
+
+@keyframes bob {
+  50% { transform:translateY(7px); }
+}
+
+.orb {
+  position:absolute;
+  border-radius:50%;
+  filter:blur(1px);
+  opacity:.28;
+  pointer-events:none;
+}
+
+.orb.one {
+  width:300px;
+  height:300px;
+  background:#d95c8c;
+  top:8%;
+  left:-150px;
+}
+
+.orb.two {
+  width:240px;
+  height:240px;
+  background:#8b4b82;
+  right:-100px;
+  bottom:8%;
+}
+
+.heart {
+  position:absolute;
+  color:#f19bb8;
+  opacity:.24;
+  animation:float 9s ease-in-out infinite;
+}
+
+.heart.h1 {
+  left:12%;
+  top:24%;
+  font-size:24px;
+}
+
+.heart.h2 {
+  right:13%;
+  top:30%;
+  font-size:18px;
+  animation-delay:2s;
+}
+
+.heart.h3 {
+  left:22%;
+  bottom:18%;
+  font-size:14px;
+  animation-delay:4s;
+}
+
+@keyframes float {
+  50% {
+    transform:translateY(-22px) rotate(12deg);
+    opacity:.55;
+  }
+}
+
+/* STORY */
+
+.intro-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:55px;
+  align-items:center;
+}
+
+.photo-frame {
+  position:relative;
+  padding:12px;
+  border:1px solid #e8a9bf55;
+  border-radius:190px 190px 22px 22px;
+  background:#ffffff08;
+  transform:rotate(-2deg);
+}
+
+.photo-frame img {
+  display:block;
+  width:100%;
+  height:490px;
+  object-fit:cover;
+  border-radius:180px 180px 14px 14px;
+  filter:saturate(.82);
+}
+
+.photo-caption {
+  position:absolute;
+  bottom:-18px;
+  right:-16px;
+  background:#f0b2c5;
+  color:#341526;
+  padding:15px 20px;
+  border-radius:4px;
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  box-shadow:0 12px 35px #0005;
+}
+
+.copy p { font-size:16px; }
+
+.signature {
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  color:var(--pink);
+  font-size:24px;
+  margin-top:24px;
+}
+
+/* COUNTER */
+
+.counter-section {
+  padding-top:45px;
+  padding-bottom:100px;
+}
+
+.counter-card {
+  border:1px solid #eaa5bd55;
+  border-radius:26px;
+  padding:45px 24px;
+  background:linear-gradient(135deg,#ffffff0b,#ffffff03);
+  text-align:center;
+  box-shadow:0 25px 80px #0003;
+}
+
+.big-number {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(82px,18vw,150px);
+  line-height:1;
+  color:var(--pink);
+  text-shadow:0 0 45px #e66c9a55;
+}
+
+.counter-label {
+  font-size:12px;
+  letter-spacing:.28em;
+  text-transform:uppercase;
+  color:#e6c6d3;
+  margin-top:15px;
+}
+
+.counter-note {
+  margin:22px auto 0;
+  max-width:520px;
+}
+
+/* GALLERY */
+
+.gallery {
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  gap:17px;
+  margin-top:45px;
+}
+
+.gallery figure {
+  margin:0;
+  position:relative;
+  overflow:hidden;
+  border-radius:16px;
+  background:#3a1a31;
+  border:1px solid #ffffff18;
+}
+
+.gallery figure:nth-child(2) {
+  transform:translateY(28px);
+}
+
+.gallery img {
+  width:100%;
+  height:340px;
+  object-fit:cover;
+  display:block;
+  transition:transform .7s;
+}
+
+.gallery figure:hover img {
+  transform:scale(1.06);
+}
+
+.gallery figcaption {
+  position:absolute;
+  bottom:0;
+  left:0;
+  right:0;
+  padding:38px 17px 17px;
+  background:linear-gradient(transparent,#160a15d9);
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+}
+
+.quote {
+  max-width:760px;
+  margin:80px auto 0;
+  text-align:center;
+}
+
+.quote-mark {
+  font-family:'Playfair Display',serif;
+  color:#e78dab;
+  font-size:72px;
+  line-height:.6;
+}
+
+.quote p {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(23px,4vw,35px);
+  line-height:1.45;
+  color:#ffe8ef;
+}
+
+/* TIMELINE */
+
+.timeline {
+  max-width:740px;
+  margin:45px auto 0;
+  position:relative;
+}
+
+.timeline:before {
+  content:"";
+  position:absolute;
+  left:17px;
+  top:8px;
+  bottom:8px;
+  width:1px;
+  background:linear-gradient(var(--pink),#8d456b);
+}
+
+.moment {
+  position:relative;
+  padding:0 0 35px 58px;
+}
+
+.dot {
+  position:absolute;
+  left:10px;
+  top:5px;
+  width:15px;
+  height:15px;
+  border-radius:50%;
+  background:var(--pink);
+  box-shadow:0 0 0 6px #e99ab522;
+}
+
+.moment h3 {
+  font-size:25px;
+  margin:0 0 7px;
+  color:#ffe4ed;
+}
+
+.moment p {
+  margin:0;
+  color:#cdb4c1;
+}
+
+/* GIFT */
+
+.gift-section {
+  padding-top:100px;
+  padding-bottom:120px;
+  text-align:center;
+}
+
+.gift-card {
+  max-width:700px;
+  margin:40px auto 0;
+  padding:42px 25px 48px;
+  border:1px solid #efa7bf66;
+  border-radius:28px;
+  background:linear-gradient(145deg,#ffffff0d,#ffffff04);
+  box-shadow:0 25px 90px #0005;
+}
+
+.gift-intro {
+  max-width:490px;
+  margin:0 auto 30px;
+}
+
+.gift-details {
+  margin:0 auto;
+}
+
+.gift-details>summary {
+  list-style:none;
+}
+
+.gift-details>summary::-webkit-details-marker {
+  display:none;
+}
+
+.gift-button {
+  border:0;
+  background:none;
+  color:inherit;
+  cursor:pointer;
+  padding:0;
+  display:block;
+  margin:10px auto 0;
+  transition:transform .3s;
+}
+
+.gift-button:hover {
+  transform:translateY(-7px) scale(1.03);
+}
+
+.gift-box {
+  width:150px;
+  height:120px;
+  position:relative;
+  margin:45px auto 25px;
+  filter:drop-shadow(0 18px 22px #0005);
+}
+
+.box-base {
+  position:absolute;
+  bottom:0;
+  left:10px;
+  width:130px;
+  height:85px;
+  background:linear-gradient(135deg,#e77c9f,#a93d69);
+  border-radius:7px 7px 12px 12px;
+}
+
+.box-base:before {
+  content:"";
+  position:absolute;
+  left:53px;
+  top:0;
+  width:24px;
+  height:100%;
+  background:#ffe0e8;
+}
+
+.box-lid {
+  position:absolute;
+  top:20px;
+  left:0;
+  width:150px;
+  height:25px;
+  background:linear-gradient(135deg,#ffb5c9,#d75e88);
+  border-radius:6px;
+  transform-origin:12% 100%;
+  transition:transform .8s cubic-bezier(.2,.8,.2,1);
+  z-index:2;
+}
+
+.box-lid:before {
+  content:"";
+  position:absolute;
+  left:63px;
+  top:0;
+  width:24px;
+  height:100%;
+  background:#fff0f2;
+}
+
+.bow {
+  position:absolute;
+  top:0;
+  left:57px;
+  width:38px;
+  height:25px;
+  z-index:3;
+}
+
+.bow:before,
+.bow:after {
+  content:"";
+  position:absolute;
+  width:24px;
+  height:17px;
+  border:7px solid #ffe4eb;
+  border-radius:50% 50% 5px 50%;
+  top:0;
+}
+
+.bow:before {
+  left:-13px;
+  transform:rotate(25deg);
+}
+
+.bow:after {
+  right:-13px;
+  transform:scaleX(-1) rotate(25deg);
+}
+
+.gift-details[open] .box-lid {
+  transform:translate(-13px,-48px) rotate(-27deg);
+}
+
+.gift-details[open] .bow {
+  transform:translate(-13px,-48px) rotate(-27deg);
+  transition:transform .8s;
+}
+
+.tap {
+  font-size:12px;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--pink);
+}
+
+.gift-details[open] .gift-message {
+  display:block;
+  animation:reveal .8s both;
+}
+
+.gift-details[open] .tap {
+  color:#ffe0e8;
+}
+
+.gift-message {
+  display:none;
+  margin:30px auto 0;
+  max-width:540px;
+  padding:30px 25px;
+  border-radius:18px;
+  background:#fce5ed;
+  color:#3b1a2c;
+}
+
+.gift-message h3 {
+  font-size:32px;
+  color:#9e3f65;
+  margin:0 0 15px;
+}
+
+.gift-message p {
+  color:#4b2c3b;
+  white-space:pre-line;
+  line-height:1.8;
+  margin:0;
+}
+
+@keyframes reveal {
+  from {
+    opacity:0;
+    transform:translateY(20px) scale(.97);
+  }
+  to {
+    opacity:1;
+    transform:none;
+  }
+}
+
+/* FOOTER */
+
+.footer {
+  text-align:center;
+  padding:0 20px 45px;
+  color:#a98b9c;
+  font-size:12px;
+  letter-spacing:.08em;
+}
+
+.footer span { color:var(--pink); }
+
+/* ANIMATIONS */
+
+.reveal {
+  opacity:1;
+  transform:none;
+  transition:opacity .8s ease,transform .8s ease;
+}
+
+.js-ready .reveal {
+  opacity:0;
+  transform:translateY(24px);
+}
+
+.js-ready .reveal.visible {
+  opacity:1;
+  transform:none;
+}
+
+/* MOBILE */
+
+@media(max-width:700px) {
+  section {
+    padding:72px 20px;
+  }
+
+  .hero { padding-top:70px; }
+
+  .intro-grid {
+    grid-template-columns:1fr;
+    gap:38px;
+  }
+
+  .photo-frame {
+    max-width:390px;
+    margin:0 auto;
+  }
+
+  .photo-frame img { height:410px; }
+
+  .copy { text-align:center; }
+
+  .gallery {
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+  }
+
+  .gallery figure:last-child { display:none; }
+
+  .gallery img { height:250px; }
+
+  .gallery figure:nth-child(2) {
+    transform:translateY(18px);
+  }
+
+  .counter-card { padding:38px 18px; }
+
+  .gift-card { padding:34px 18px 40px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,
+  *:before,
+  *:after {
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important;
+    scroll-behavior:auto!important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+
+  <div class="heart h1">♡</div>
+  <div class="heart h2">♥</div>
+  <div class="heart h3">♡</div>
+
+  <div class="hero-inner">
+    <div class="hero-kicker">маленькая история о большой любви</div>
+
+    <h1>1000 дней<br><em>с тобой</em></h1>
+
+    <p class="hero-sub">
+      Ты — моё любимое совпадение, моя радость
+      и человек, с которым хочется прожить
+      ещё миллион таких дней.
+    </p>
+
+    <div class="hero-date">
+      ДАНЯ &nbsp;·&nbsp; ВАРЯ &nbsp;·&nbsp; НАША ИСТОРИЯ
+    </div>
+
+    <a class="scroll" href="#story">
+      листай нашу историю <span>↓</span>
+    </a>
+  </div>
+</header>
+
+<section id="story">
+ <div class="container intro-grid">
+
+  <div class="photo-frame reveal">
+   <img
+    src="foto1.jpg"
+    alt="Романтическое фото пары"
+   >
+
+   <div class="photo-caption">моя любимая девочка ♡</div>
+  </div>
+
+  <div class="copy reveal">
+   <div class="eyebrow">01 / наша история</div>
+
+   <h2>И всё ещё<br><em>выбираю тебя.</em></h2>
+
+   <p>
+    Когда-то всё началось с обычного дня.
+    Мы даже не знали, сколько воспоминаний,
+    улыбок, разговоров и маленьких моментов
+    нас ждёт впереди.
+   </p>
+
+   <p>
+    А сегодня у нас уже 1000 дней.
+    И если бы мне дали возможность начать
+    всё сначала, я бы снова нашёл тебя.
+    Снова выбрал бы тебя. И снова влюбился бы.
+   </p>
+
+   <div class="signature">Твой Даня ♡</div>
+  </div>
+
+ </div>
+</section>
+
+<section class="counter-section">
+ <div class="container">
+
+  <div class="counter-card reveal">
+   <div class="eyebrow">02 / целая маленькая вечность</div>
+
+   <div class="big-number">1000</div>
+
+   <div class="counter-label">дней вместе</div>
+
+   <p class="counter-note">
+    Это 24 000 часов, 1 440 000 минут
+    и бесконечно много причин улыбаться,
+    когда я думаю о тебе.
+   </p>
+  </div>
+
+ </div>
+</section>
+
+<section>
+ <div class="container center">
+
+  <div class="eyebrow">
+   03 / мгновения, которые хочется хранить
+  </div>
+
+  <h2>
+   Из тысячи моментов<br>
+   складывается <em>наше счастье.</em>
+  </h2>
+
+  <p>И это только начало нашей фотокниги…</p>
+
+  <div class="gallery">
+
+   <figure class="reveal">
+    <img src="foto2.JPG" alt="Влюблённая пара">
+    <figcaption>там, где ты — там мой дом</figcaption>
+   </figure>
+
+   <figure class="reveal">
+    <img src="img_5398.JPG" alt="Тёплые объятия">
+    <figcaption>мои любимые объятия</figcaption>
+   </figure>
+
+   <figure class="reveal">
+    <img src="foto4.jpg" alt="Романтический момент">
+    <figcaption>и ещё миллион впереди</figcaption>
+   </figure>
+
+  </div>
+
+  <div class="quote reveal">
+   <div class="quote-mark">“</div>
+
+   <p>
+    Мне не нужны идеальные дни.
+    Мне нужны обычные дни, в которых есть ты.
+   </p>
+  </div>
+
+ </div>
+</section>
+
+<section>
+ <div class="container">
+
+  <div class="center">
+   <div class="eyebrow">04 / самое главное</div>
+
+   <h2>
+    За что я люблю<br>
+    <em>нашу историю</em>
+   </h2>
+  </div>
+
+  <div class="timeline">
+
+   <div class="moment reveal">
+    <span class="dot"></span>
+    <h3>За твою улыбку</h3>
+    <p>
+     Потому что даже самый обычный день
+     становится лучше, когда ты улыбаешься.
+    </p>
+   </div>
+
+   <div class="moment reveal">
+    <span class="dot"></span>
+    <h3>За наше «мы»</h3>
+    <p>
+     За шутки, разговоры, нежность, поддержку
+     и всё то, что понятно только нам двоим.
+    </p>
+   </div>
+
+   <div class="moment reveal">
+    <span class="dot"></span>
+    <h3>За то, что ты — это ты</h3>
+    <p>
+     Мне не нужно, чтобы ты была идеальной.
+     Я люблю настоящую тебя.
+    </p>
+   </div>
+
+   <div class="moment reveal">
+    <span class="dot"></span>
+    <h3>За наше будущее</h3>
+    <p>
+     Потому что впереди ещё столько мест,
+     впечатлений, объятий и дней,
+     которые мы проживём вместе.
+    </p>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<section class="gift-section">
+ <div class="container">
+
+  <div class="eyebrow">05 / для тебя, моя Варя</div>
+
+  <h2>
+   А теперь…<br>
+   <em>маленький сюрприз</em>
+  </h2>
+
+  <div class="gift-card reveal">
+
+   <p class="gift-intro">
+    Я приготовил для тебя кое-что особенное.
+    Нажми на подарок — внутри спрятано
+    моё послание. ♡
+   </p>
+
+   <details class="gift-details">
+
+    <summary class="gift-button" aria-label="Открыть подарок">
+
+     <div class="gift-box">
+      <div class="box-lid"></div>
+      <div class="bow"></div>
+      <div class="box-base"></div>
+     </div>
+
+     <div class="tap">нажми, чтобы открыть ♡</div>
+
+    </summary>
+
+    <div class="gift-message">
+
+     <h3>Моей любимой Варе ❤️</h3>
+
+     <p>Варюш, с нашими 1000 днями! ❤️
+
+ Очень Странные Дела, 
+ Сезон 4,
+  Серия 9,
+  Время: 01:32:27.
+
+Твой Даня ❤️</p>
+
+    </div>
+
+   </details>
+
+  </div>
+
+ </div>
+</section>
+
+<footer class="footer">
+ С любовью, <span>Даня</span> ·
+ 1000 дней — и это только начало ♡
+</footer>
+
+<script>
+/* Плавное появление разделов при прокрутке */
+
+if ('IntersectionObserver' in window) {
+
+  document.documentElement.classList.add('js-ready');
+
+  const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+      if (entry.isIntersecting) {
+
+        entry.target.classList.add('visible');
+
+        observer.unobserve(entry.target);
+
+      }
+
+    });
+
+  }, { threshold: 0.08 });
+
+  document.querySelectorAll('.reveal').forEach(el => {
+    observer.observe(el);
+  });
+
+} else {
+
+  document.querySelectorAll('.reveal').forEach(el => {
+    el.classList.add('visible');
+  });
+
+}
+</script>
+
+</body>
+</html>
